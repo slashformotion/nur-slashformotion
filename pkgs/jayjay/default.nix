@@ -1,21 +1,21 @@
-{
-  lib,
-  rustPlatform,
-  fetchFromGitHub,
-  pkg-config,
-  makeBinaryWrapper,
-  fontconfig,
-  freetype,
-  libxkbcommon,
-  vulkan-loader,
-  libGL,
-  stdenv,
-  wayland,
-  libx11,
-  libxcb,
-  git,
-  jujutsu,
-  nix-update-script,
+{ lib
+, rustPlatform
+, fetchFromGitHub
+, pkg-config
+, makeBinaryWrapper
+, fontconfig
+, freetype
+, libxkbcommon
+, vulkan-loader
+, libGL
+, stdenv
+, wayland
+, libx11
+, libxcb
+, git
+, jujutsu
+, nix-update-script
+,
 }:
 
 rustPlatform.buildRustPackage (finalAttrs: {

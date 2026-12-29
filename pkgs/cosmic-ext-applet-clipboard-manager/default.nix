@@ -1,17 +1,17 @@
-{
-  lib,
-  rustPlatform,
-  fetchFromGitHub,
-  pkg-config,
-  makeBinaryWrapper,
-  fontconfig,
-  freetype,
-  libxkbcommon,
-  wayland,
-  libx11,
-  libxcb,
-  sqlite,
-  nix-update-script,
+{ lib
+, rustPlatform
+, fetchFromGitHub
+, pkg-config
+, makeBinaryWrapper
+, fontconfig
+, freetype
+, libxkbcommon
+, wayland
+, libx11
+, libxcb
+, sqlite
+, nix-update-script
+,
 }:
 
 rustPlatform.buildRustPackage (finalAttrs: {
