@@ -9,7 +9,6 @@
 
 | Package | Description |
 | --- | --- |
-| [jayjay](https://github.com/hewigovens/jayjay) | GUI and CLI for the Jujutsu version control system |
 | [cosmic-ext-applet-clipboard-manager](https://github.com/cosmic-ext-orbit/clipboard-manager) | Clipboard manager applet for COSMIC |
 | [gui-scale-applet](https://github.com/cosmic-ext-orbit/gui-scale-applet) | COSMIC applet for Tailscale |
 | [beancount-format](https://github.com/trim21/beancount-format) | Beancount formater written in rust |

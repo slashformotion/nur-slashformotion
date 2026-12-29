@@ -19,7 +19,7 @@
   # flakeModules = { }; # flake-parts modules
   overlays = import ./overlays; # nixpkgs overlays
 
-  jayjay = pkgs.callPackage ./pkgs/jayjay { };
+  # jayjay = pkgs.callPackage ./pkgs/jayjay { };
   cosmic-ext-applet-clipboard-manager = pkgs.callPackage ./pkgs/cosmic-ext-applet-clipboard-manager { };
   gui-scale-applet = pkgs.callPackage ./pkgs/gui-scale-applet { };
   beancount-format = pkgs.callPackage ./pkgs/beancount-format { };
