@@ -1,9 +1,9 @@
-{
-  lib,
-  fetchFromGitHub,
-  rustPlatform,
-  python3,
-  nix-update-script,
+{ lib
+, fetchFromGitHub
+, rustPlatform
+, python3
+, nix-update-script
+,
 }:
 
 rustPlatform.buildRustPackage (finalAttrs: {
